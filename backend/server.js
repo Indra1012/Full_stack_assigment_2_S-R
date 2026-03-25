@@ -29,7 +29,7 @@ app.get('/api/health', (req, res) => {
 });
 
 // Fallback → serve frontend
-app.get('*', (req, res) => {
+app.use((req, res) => {
   if (!req.path.startsWith('/api')) {
     res.sendFile(path.join(__dirname, '../frontend/index.html'));
   }

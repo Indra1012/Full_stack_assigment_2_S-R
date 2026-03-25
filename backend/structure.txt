@@ -1,0 +1,24 @@
+Folder PATH listing for volume Windows
+Volume serial number is 48C3-D98D
+C:.
+|   .env.example
+|   package.json
+|   server.js
+|   structure.txt
+|   
++---config
+|       db.js
+|       
++---middleware
+|       auth.js
+|       
++---models
+|       Course.js
+|       Enrollment.js
+|       Student.js
+|       
+\---routes
+        auth.js
+        courses.js
+        enrollments.js
+        
